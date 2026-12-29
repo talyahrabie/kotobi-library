@@ -1,0 +1,708 @@
+{
+ "books": [
+  {
+   "id": "jazirat-al-kanz",
+   "title": "جزيرة الكنز",
+   "author": "روبرت لويس ستيفنسون",
+   "pages": 320,
+   "category": "أطفال وناشئة",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "مغامرة جيم هوكينز وخريطة الكنز والسفينة والقراصنة في أشهر روايات المغامرات للناشئة، بترجمة عربية جديدة من كتبي الرقمية.",
+   "description_en": "Jim Hawkins, a treasure map, a sailing ship and pirates in the most famous adventure novel for young readers, in a new Arabic translation from Kotobi Digital.",
+   "badge": "ترجمة جديدة — قريبًا",
+   "cover": "assets/covers-svg/jazirat-al-kanz.svg"
+  },
+  {
+   "id": "an-nabi",
+   "title": "النبي",
+   "author": "جبران خليل جبران",
+   "pages": 96,
+   "category": "فلسفة وفكر",
+   "prices": {
+    "7": 5,
+    "14": 10,
+    "21": 15
+   },
+   "description": "المصطفى يودّع أهل أورفليس بستة وعشرين حديثًا في الحب والزواج والعمل والحرية والموت، بترجمة عربية جديدة من كتبي الرقمية.",
+   "description_en": "Almustafa bids farewell to the people of Orphalese with twenty-six discourses on love, marriage, work, freedom and death, in a new Arabic translation from Kotobi Digital.",
+   "badge": "ترجمة جديدة — قريبًا",
+   "cover": "assets/covers-svg/an-nabi.svg"
+  },
+  {
+   "id": "mughamarat-sherlock-holmes",
+   "title": "مغامرات شيرلوك هولمز",
+   "author": "آرثر كونان دويل",
+   "pages": 320,
+   "category": "روايات",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "اثنتا عشرة قضية من أشهر قضايا شيرلوك هولمز والدكتور واتسون في شوارع لندن الضبابية، بترجمة عربية جديدة من كتبي الرقمية.",
+   "description_en": "Twelve of the most famous cases of Sherlock Holmes and Dr Watson in foggy London, in a new Arabic translation from Kotobi Digital.",
+   "badge": "ترجمة جديدة — قريبًا",
+   "cover": "assets/covers-svg/mughamarat-sherlock-holmes.svg"
+  },
+  {
+   "id": "hayat-muhammad",
+   "title": "حياة محمد",
+   "author": "محمد حسين هيكل",
+   "pages": 881,
+   "category": "تاريخ وسير ذاتية",
+   "prices": {
+    "7": 15,
+    "14": 20,
+    "21": 25
+   },
+   "description": "السيرة النبوية الشهيرة بأسلوب هيكل الأدبي الرصين، من المولد إلى الوفاة في 36 فصلًا. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "Muhammad Husayn Haykal's celebrated biography of the Prophet Muhammad, told in his refined literary style from birth to death across 36 chapters. A clean, revised edition from Kotobi Digital.",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/hayat-muhammad.svg"
+  },
+  {
+   "id": "armanusa-al-misriyya",
+   "title": "أرمانوسة المصرية",
+   "author": "جرجي زيدان",
+   "pages": 345,
+   "category": "روايات",
+   "prices": {
+    "7": 20,
+    "14": 25,
+    "21": 30
+   },
+   "description": "رواية تاريخية عن فتح مصر وقصة أرمانوسة، بجاذبية مصرية خاصة. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/armanusa-al-misriyya.svg"
+  },
+  {
+   "id": "al-ajniha-al-mutakassira",
+   "title": "الأجنحة المتكسرة",
+   "author": "جبران خليل جبران",
+   "pages": 97,
+   "category": "روايات",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "قصة حب خالدة بين سلمى كرامة وبطل الرواية في بيروت مطلع القرن العشرين، بلغة جبران الشعرية الرقيقة. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/al-ajniha-al-mutakassira.svg"
+  },
+  {
+   "id": "al-arwah-al-mutamarrida",
+   "title": "الأرواح المتمردة",
+   "author": "جبران خليل جبران",
+   "pages": 113,
+   "category": "قصص قصيرة",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "قصص جبران القصيرة المؤثرة في الحب والحرية والتمرد على الظلم. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/al-arwah-al-mutamarrida.svg"
+  },
+  {
+   "id": "al-ayyam",
+   "title": "الأيام",
+   "author": "طه حسين",
+   "pages": 442,
+   "category": "تاريخ وسير ذاتية",
+   "prices": {
+    "7": 25,
+    "14": 30,
+    "21": 35
+   },
+   "description": "سيرة طه حسين الذاتية في أجزائها الثلاثة: من قرية صعيدية إلى الأزهر وفرنسا، رحلة الصبي الكفيف الذي صار عميد الأدب العربي. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/al-ayyam.svg"
+  },
+  {
+   "id": "al-buasa",
+   "title": "البؤساء",
+   "author": "فيكتور هوجو — ترجمة حافظ إبراهيم",
+   "pages": 240,
+   "category": "روايات",
+   "prices": {
+    "7": 20,
+    "14": 25,
+    "21": 30
+   },
+   "description": "الجزء الأول «فانتين» من رواية هوجو الخالدة بترجمة حافظ إبراهيم الكلاسيكية. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/al-buasa.svg"
+  },
+  {
+   "id": "al-bukhala",
+   "title": "البخلاء",
+   "author": "الجاحظ",
+   "pages": 269,
+   "category": "أدب وتراث",
+   "prices": {
+    "7": 20,
+    "14": 25,
+    "21": 30
+   },
+   "description": "نوادر الجاحظ الخالدة عن البخلاء في قصص قصيرة سريعة الإنهاء وفكاهة لا تشيخ. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/al-bukhala.svg"
+  },
+  {
+   "id": "al-hajjaj-ibn-yusuf",
+   "title": "الحجاج بن يوسف",
+   "author": "جرجي زيدان",
+   "pages": 276,
+   "category": "روايات",
+   "prices": {
+    "7": 20,
+    "14": 25,
+    "21": 30
+   },
+   "description": "رواية تاريخية عن الحجاج بن يوسف الثقفي وعصره، من سلسلة روايات جرجي زيدان التاريخية الشهيرة. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/al-hajjaj-ibn-yusuf.svg"
+  },
+  {
+   "id": "as-sindbad-al-bahri",
+   "title": "السندباد البحري",
+   "author": "كامل كيلاني",
+   "pages": 85,
+   "category": "أطفال وناشئة",
+   "prices": {
+    "7": 5,
+    "14": 10,
+    "21": 15
+   },
+   "description": "رحلات السندباد السبع المدهشة في صياغة كامل كيلاني السلسة، مغامرات بحرية لا تُملّ للكبار والصغار. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/as-sindbad-al-bahri.svg"
+  },
+  {
+   "id": "al-abarat",
+   "title": "العبرات",
+   "author": "مصطفى لطفي المنفلوطي",
+   "pages": 185,
+   "category": "قصص قصيرة",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "ثماني قصص من أشهر ما كتب المنفلوطي، بطبعتها الأولى سنة 1915: قصص مؤثرة في الحب والوفاء والبؤس بلغة المنفلوطي الآسرة. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/al-abarat.svg"
+  },
+  {
+   "id": "al-mustatraf",
+   "title": "المستطرف",
+   "author": "الأبشيهي",
+   "pages": 1502,
+   "category": "أدب وتراث",
+   "prices": {
+    "7": 20,
+    "14": 25,
+    "21": 30
+   },
+   "description": "موسوعة الأبشيهي الأدبية في 84 بابًا من النوادر والحكايات والأمثال. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/al-mustatraf.svg"
+  },
+  {
+   "id": "al-muqaddima",
+   "title": "المقدمة",
+   "author": "ابن خلدون",
+   "pages": 771,
+   "category": "فكر وتاريخ",
+   "prices": {
+    "7": 30,
+    "14": 35,
+    "21": 40
+   },
+   "description": "مقدمة ابن خلدون كاملة بفصولها الـ208: تأسيس علم الاجتماع وفلسفة التاريخ. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/al-muqaddima.svg"
+  },
+  {
+   "id": "an-nazarat",
+   "title": "النظرات",
+   "author": "مصطفى لطفي المنفلوطي",
+   "pages": 770,
+   "category": "مقالات",
+   "prices": {
+    "7": 20,
+    "14": 25,
+    "21": 30
+   },
+   "description": "مقالات المنفلوطي كاملة في أجزائها الثلاثة (127 مقالًا) بلغة عذبة وأسلوب آسر. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/an-nazarat.svg"
+  },
+  {
+   "id": "jami-al-ulum-wa-al-hikam",
+   "title": "جامع العلوم والحكم",
+   "author": "ابن رجب الحنبلي",
+   "pages": 913,
+   "category": "دين وفكر",
+   "prices": {
+    "7": 25,
+    "14": 30,
+    "21": 35
+   },
+   "description": "شرح ابن رجب الشهير للأحاديث الخمسين الجامعة لقواعد الإسلام. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/jami-al-ulum-wa-al-hikam.svg"
+  },
+  {
+   "id": "hayy-ibn-yaqzan",
+   "title": "حي بن يقظان",
+   "author": "ابن طفيل",
+   "pages": 134,
+   "category": "فلسفة وفكر",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "القصة الفلسفية العالمية عن طفل نشأ وحيدًا في جزيرة فاهتدى بعقله إلى الحقيقة. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/hayy-ibn-yaqzan.svg"
+  },
+  {
+   "id": "duaa-al-karawan",
+   "title": "دعاء الكروان",
+   "author": "طه حسين",
+   "pages": 190,
+   "category": "روايات",
+   "prices": {
+    "7": 15,
+    "14": 20,
+    "21": 25
+   },
+   "description": "رواية آمنة التي تنتقم لأختها من مهندس الري، في واحدة من أشهر روايات طه حسين وأكثرها تأثيرًا. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/duaa-al-karawan.svg"
+  },
+  {
+   "id": "diwan-al-mutanabbi",
+   "title": "ديوان المتنبي",
+   "author": "المتنبي",
+   "pages": 560,
+   "category": "شعر",
+   "prices": {
+    "7": 25,
+    "14": 30,
+    "21": 35
+   },
+   "description": "ديوان المتنبي كاملًا: 288 قصيدة و5,358 بيتًا بمقابلة شرحي الواحدي والبرقوقي. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/diwan-al-mutanabbi.svg"
+  },
+  {
+   "id": "risalat-al-ghufran",
+   "title": "رسالة الغفران",
+   "author": "أبو العلاء المعري",
+   "pages": 287,
+   "category": "أدب وتراث",
+   "prices": {
+    "7": 20,
+    "14": 25,
+    "21": 30
+   },
+   "description": "رحلة ابن القارح إلى العالم الآخر في رسالة المعري الخالدة. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/risalat-al-ghufran.svg"
+  },
+  {
+   "id": "riyad-as-salihin",
+   "title": "رياض الصالحين",
+   "author": "الإمام النووي",
+   "pages": 844,
+   "category": "دين وفكر",
+   "prices": {
+    "7": 30,
+    "14": 35,
+    "21": 40
+   },
+   "description": "مختارات الإمام النووي من صحيح الأحاديث في الأخلاق والعبادات والمعاملات، مرتبة في أبواب سهلة القراءة. طبعة نظيفة منقّحة من كتبي الرقمية بتشكيل كامل ونص مضبوط.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/riyad-as-salihin.svg"
+  },
+  {
+   "id": "zaynab",
+   "title": "زينب",
+   "author": "محمد حسين هيكل",
+   "pages": 324,
+   "category": "روايات",
+   "prices": {
+    "7": 20,
+    "14": 25,
+    "21": 30
+   },
+   "description": "أول رواية عربية حديثة: قصة زينب وحامد في الريف المصري، كتبها هيكل سنة 1910 فصارت علامة في تاريخ الرواية العربية. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/zaynab.svg"
+  },
+  {
+   "id": "sara",
+   "title": "سارة",
+   "author": "عباس محمود العقاد",
+   "pages": 195,
+   "category": "روايات",
+   "prices": {
+    "7": 15,
+    "14": 20,
+    "21": 25
+   },
+   "description": "رواية العقاد الوحيدة: قصة حب همام وسارة وتحليل نفسي دقيق للغيرة والحب، مع مقدمة المؤلف للطبعة الثانية. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/sara.svg"
+  },
+  {
+   "id": "tawq-al-hamama",
+   "title": "طوق الحمامة",
+   "author": "ابن حزم الأندلسي",
+   "pages": 226,
+   "category": "أدب وتراث",
+   "prices": {
+    "7": 15,
+    "14": 20,
+    "21": 25
+   },
+   "description": "رسالة ابن حزم الأشهر في الحب والمحبين، بأسلوب رشيق وقصص من الأندلس. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/tawq-al-hamama.svg"
+  },
+  {
+   "id": "abqariyyat-muhammad",
+   "title": "عبقرية محمد",
+   "author": "عباس محمود العقاد",
+   "pages": 227,
+   "category": "تاريخ وسير ذاتية",
+   "prices": {
+    "7": 20,
+    "14": 25,
+    "21": 30
+   },
+   "description": "سيرة النبي ﷺ بتحليل العقاد لعبقرية الدعوة والقيادة. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/abqariyyat-muhammad.svg"
+  },
+  {
+   "id": "fath-al-andalus",
+   "title": "فتح الأندلس",
+   "author": "جرجي زيدان",
+   "pages": 350,
+   "category": "روايات",
+   "prices": {
+    "7": 20,
+    "14": 25,
+    "21": 30
+   },
+   "description": "رواية تاريخية عن فتح الأندلس من سلسلة جرجي زيدان الشهيرة. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/fath-al-andalus.svg"
+  },
+  {
+   "id": "qasas-al-anbiya",
+   "title": "قصص الأنبياء",
+   "author": "ابن كثير",
+   "pages": 904,
+   "category": "دين وفكر",
+   "prices": {
+    "7": 25,
+    "14": 30,
+    "21": 35
+   },
+   "description": "قصص الأنبياء من آدم إلى محمد ﷺ برواية ابن كثير الموثقة، للأسرة كلها. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/qasas-al-anbiya.svg"
+  },
+  {
+   "id": "kalila-wa-dimna",
+   "title": "كليلة ودمنة",
+   "author": "ابن المقفع",
+   "pages": 213,
+   "category": "قصص",
+   "prices": {
+    "7": 20,
+    "14": 25,
+    "21": 30
+   },
+   "description": "حكايات الحيوان الخالدة على لسان بيدبا الفيلسوف، في ترجمة ابن المقفع التي صارت أصلًا من أصول النثر العربي. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/kalila-wa-dimna.svg"
+  },
+  {
+   "id": "kama-yufakkir-al-insan",
+   "title": "كما يفكر الإنسان",
+   "author": "جيمس ألين",
+   "pages": 40,
+   "category": "تطوير ذات",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "الكتيّب الكلاسيكي الذي غيّر حياة ملايين القرّاء: كيف يصنع الفكرُ الظروفَ والصحةَ والمصير. ترجمة عربية جديدة من كتبي الرقمية، يُقرأ في جلسة واحدة.",
+   "description_en": "",
+   "badge": "ترجمة جديدة",
+   "cover": "assets/covers-svg/kama-yufakkir-al-insan.svg"
+  },
+  {
+   "id": "majdulin",
+   "title": "ماجدولين",
+   "author": "مصطفى لطفي المنفلوطي",
+   "pages": 300,
+   "category": "روايات",
+   "prices": {
+    "7": 15,
+    "14": 20,
+    "21": 25
+   },
+   "description": "قصة الحب الشهيرة بين ستيفن وماجدولين بلغة المنفلوطي العذبة. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/majdulin.svg"
+  },
+  {
+   "id": "mukhtarat-alf-layla",
+   "title": "مختارات ألف ليلة وليلة",
+   "author": "تراث شعبي",
+   "pages": 893,
+   "category": "قصص",
+   "prices": {
+    "7": 20,
+    "14": 25,
+    "21": 30
+   },
+   "description": "أشهر حكايات ألف ليلة وليلة كاملة النصوص: علاء الدين وعلي بابا والسندباد البري وغيرها، من طبعة بولاق والمخطوطات. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/mukhtarat-alf-layla.svg"
+  },
+  {
+   "id": "misbah-alaa-ad-din",
+   "title": "مصباح علاء الدين",
+   "author": "كامل كيلاني",
+   "pages": 81,
+   "category": "أطفال وناشئة",
+   "prices": {
+    "7": 5,
+    "14": 10,
+    "21": 15
+   },
+   "description": "حكاية علاء الدين والمصباح السحري بصياغة كامل كيلاني المحبوبة للصغار والكبار. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/misbah-alaa-ad-din.svg"
+  },
+  {
+   "id": "min-hayat-ar-rasul",
+   "title": "من حياة الرسول",
+   "author": "كامل كيلاني",
+   "pages": 109,
+   "category": "أدب وتراث",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "سيرة الرسول ﷺ للناشئة في أربعة أجزاء كاملة بصياغة كامل كيلاني السلسة: من المولد السعيد إلى شدائد وأزمات. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/min-hayat-ar-rasul.svg"
+  },
+  {
+   "id": "nawadir-juha",
+   "title": "نوادر جحا",
+   "author": "كامل كيلاني",
+   "pages": 269,
+   "category": "أطفال وناشئة",
+   "prices": {
+    "7": 5,
+    "14": 10,
+    "21": 15
+   },
+   "description": "نوادر جحا الفكاهية بصياغة كامل كيلاني السلسة للصغار والكبار. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/nawadir-juha.svg"
+  },
+  {
+   "id": "abqariyyat-umar",
+   "title": "عبقرية عمر",
+   "author": "عباس محمود العقاد",
+   "pages": 324,
+   "category": "تاريخ وسير ذاتية",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "سيرة عمر بن الخطاب بتحليل العقاد لعبقرية العدل والحكم، من سلسلة العبقريات الشهيرة. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "Abbas Mahmoud al-Aqqad's celebrated portrait of Umar ibn al-Khattab, analysing the genius of his justice and governance. Part of al-Aqqad's famous \"Geniuses\" series, in a clean revised edition by Kotobi Digital.",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/abqariyyat-umar.svg"
+  },
+  {
+   "id": "ibrahim-al-katib",
+   "title": "إبراهيم الكاتب",
+   "author": "إبراهيم عبد القادر المازني",
+   "pages": 372,
+   "category": "روايات",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "رواية المازني الرائدة في 40 فصلًا: كاتب شاب بين الحب والطموح وسخرية الحياة، بروح المازني الفكاهية. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "Ibrahim al-Mazini's pioneering novel in 40 chapters: a young writer torn between love, ambition and life's ironies, told with al-Mazini's trademark wit. A clean revised edition by Kotobi Digital.",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/ibrahim-al-katib.svg"
+  },
+  {
+   "id": "fajr-al-islam",
+   "title": "فجر الإسلام",
+   "author": "أحمد أمين",
+   "pages": 448,
+   "category": "فكر وتاريخ",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "مدخل أحمد أمين الشهير إلى التاريخ الثقافي الإسلامي: الحياة العقلية والاجتماعية في صدر الإسلام. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "Ahmed Amin's famous introduction to Islamic cultural history, tracing the intellectual and social life of early Islam. A clean revised edition by Kotobi Digital.",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/fajr-al-islam.svg"
+  },
+  {
+   "id": "hadith-isa-ibn-hisham",
+   "title": "حديث عيسى بن هشام",
+   "author": "محمد المويلحي",
+   "pages": 448,
+   "category": "روايات",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "رواية المويلحي التأسيسية: باشا من عصر محمد علي يبعث في القاهرة الحديثة فيجول في مجتمعها ناقدًا ساخرًا. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "Muhammad al-Muwaylihi's foundational novel: a pasha from the age of Muhammad Ali is resurrected in modern Cairo and tours its society with sharp, satirical eyes. A clean revised edition by Kotobi Digital.",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/hadith-isa-ibn-hisham.svg"
+  },
+  {
+   "id": "wahy-al-qalam",
+   "title": "وحي القلم",
+   "author": "مصطفى صادق الرافعي",
+   "pages": 420,
+   "category": "مقالات",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "مختارات من «وحي القلم» للرافعي: 31 مقالة كاملة من أجزائه الثلاثة، منها «القلب المسكين» و«قرآن الفجر»، ببيان الرافعي الخالد. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "Selected essays from Mustafa Sadiq al-Rafi'i's \"Wahy al-Qalam\": 31 complete pieces from its three volumes, including \"The Poor Heart\" and \"Qur'an of Dawn\", in al-Rafi'i's timeless eloquence. A clean revised edition by Kotobi Digital.",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/wahy-al-qalam.svg"
+  },
+  {
+   "id": "fayd-al-khatir",
+   "title": "فيض الخاطر",
+   "author": "أحمد أمين",
+   "pages": 266,
+   "category": "مقالات",
+   "prices": {
+    "7": 10,
+    "14": 15,
+    "21": 20
+   },
+   "description": "مختارات من «فيض الخاطر» لأحمد أمين: 38 مقالة من أجزائه العشرة حول الإنسان والحياة والأدب. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "Selected essays from Ahmed Amin's \"Fayd al-Khatir\": 38 pieces from its ten volumes on man, life and literature. A clean revised edition by Kotobi Digital.",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/fayd-al-khatir.svg"
+  },
+  {
+   "id": "qasas-mukhtara-taymur",
+   "title": "قصص مختارة",
+   "author": "محمود تيمور",
+   "pages": 218,
+   "category": "قصص",
+   "prices": {
+    "7": 5,
+    "14": 10,
+    "21": 15
+   },
+   "description": "عشر قصص من روائع رائد القصة القصيرة المصرية محمود تيمور، من مجموعته «إحسان لله... وقصص أخرى». طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "Ten stories by Mahmoud Taymour, pioneer of the Egyptian short story, from his collection \"Ihsan Lillah... and Other Stories\". A clean revised edition by Kotobi Digital.",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/qasas-mukhtara-taymur.svg"
+  },
+  {
+   "id": "tahrir-al-mara",
+   "title": "تحرير المرأة",
+   "author": "قاسم أمين",
+   "pages": 165,
+   "category": "فكر وتاريخ",
+   "prices": {
+    "7": 5,
+    "14": 10,
+    "21": 15
+   },
+   "description": "كتاب قاسم أمين التأسيسي (1899) في قضية المرأة والتعليم والحجاب، بنصه الكامل وجداوله الإحصائية. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "Qasim Amin's foundational 1899 book on women, education and the veil, in its full text with its statistical tables. A clean revised edition by Kotobi Digital.",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/tahrir-al-mara.svg"
+  },
+  {
+   "id": "risalat-at-tawhid",
+   "title": "رسالة التوحيد",
+   "author": "محمد عبده",
+   "pages": 166,
+   "category": "دين وفكر",
+   "prices": {
+    "7": 5,
+    "14": 10,
+    "21": 15
+   },
+   "description": "رسالة الإمام محمد عبده في علم التوحيد بنص الطبعة الأميرية الأولى (1898)، متن المؤلف وحده دون تعليقات. طبعة نظيفة منقّحة من كتبي الرقمية.",
+   "description_en": "Imam Muhammad Abduh's treatise on theology, following the text of the first Amiri Press edition (1898), the author's text alone without commentary. A clean revised edition by Kotobi Digital.",
+   "badge": "طبعة نظيفة",
+   "cover": "assets/covers-svg/risalat-at-tawhid.svg"
+  }
+ ]
+}

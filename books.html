@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>الكتب | مكتبة الاستعارة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><a class="logo" href="index.html">مكتبة <span>الاستعارة</span></a>
+<nav><a href="index.html">الرئيسية</a><a href="books.html">الكتب</a><a href="how.html">كيف تعمل الاستعارة</a><a href="terms.html">الشروط</a><a href="privacy.html">الخصوصية</a><a href="contact.html">تواصل</a></nav></header>
+
+<div class="wrap"><h2>الكتب</h2><p id="count"></p>
+<div class="tools"><input id="q" type="search" placeholder="ابحث بالعنوان أو المؤلف…">
+<select id="cat"><option value="">كل التصنيفات</option></select></div>
+<div class="grid" id="grid"></div><p id="empty" hidden>لا توجد نتائج مطابقة.</p></div>
+<script src="assets/app.js"></script><script>
+let ALL=[];
+function render(){const q=document.getElementById("q").value.trim(),c=document.getElementById("cat").value;
+const bs=ALL.filter(b=>(!c||b.category===c)&&(!q||b.title.includes(q)||b.author.includes(q)));
+document.getElementById("grid").innerHTML=bs.map(card).join("");
+document.getElementById("count").textContent=bs.length+" كتابًا";
+document.getElementById("empty").hidden=bs.length>0}
+loadCatalog().then(bs=>{ALL=bs;const sel=document.getElementById("cat");
+[...new Set(bs.map(b=>b.category))].sort().forEach(c=>sel.insertAdjacentHTML("beforeend",`<option>${c}</option>`));
+document.getElementById("q").addEventListener("input",render);sel.addEventListener("change",render);render()});
+</script><footer>مكتبة الاستعارة — نسخة تجريبية قيد البناء، الدفع والقارئ لم يُفعّلا بعد.<br>
+<a href="how.html">كيف تعمل الاستعارة</a> · <a href="terms.html">الشروط</a> · <a href="privacy.html">الخصوصية</a> · <a href="contact.html">تواصل</a></footer>
+</body></html>

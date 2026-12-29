@@ -1,0 +1,24 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>استعارة كتب إلكترونية في مصر | مكتبة الاستعارة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><a class="logo" href="index.html">مكتبة <span>الاستعارة</span></a>
+<nav><a href="index.html">الرئيسية</a><a href="books.html">الكتب</a><a href="how.html">كيف تعمل الاستعارة</a><a href="terms.html">الشروط</a><a href="privacy.html">الخصوصية</a><a href="contact.html">تواصل</a></nav></header>
+
+<section class="hero"><h1>اقرأ الكتاب اللي نفسك فيه.. من غير ما تشتريه</h1>
+<p>استعر الكتاب الواحد 7 أو 14 أو 21 يومًا بسعر واضح قبل ما تبدأ، واقرأ أونلاين داخل الموقع، وقيمة الاستعارة تتخصم من تمن الشراء لو اشتريت خلال 30 يومًا.</p>
+<a class="btn" href="books.html">تصفح الكتب</a></section>
+<div class="wrap"><h2>ازاي الاستعارة بتشتغل؟</h2><div class="steps">
+<div class="step"><b>1</b>اختر كتابك من الكتالوج.</div>
+<div class="step"><b>2</b>استعره 7 أو 14 أو 21 يومًا.</div>
+<div class="step"><b>3</b>اقرأ أونلاين داخل الموقع، واشتريه بخصم قيمة الاستعارة خلال 30 يومًا.</div></div>
+<h2>كتب مختارة</h2><div class="grid" id="featured"></div>
+<p style="text-align:center;margin-top:24px"><a class="btn" href="books.html">عرض كل الكتب</a></p></div>
+<script src="assets/app.js"></script><script>
+loadCatalog().then(bs=>{const ids=["nawadir-juha","mukhtarat-alf-layla","as-sindbad-al-bahri","misbah-alaa-ad-din","riyad-as-salihin","kama-yufakkir-al-insan","al-bukhala","duaa-al-karawan"];
+document.getElementById("featured").innerHTML=ids.map(id=>bs.find(b=>b.id===id)).filter(Boolean).map(card).join("")});
+</script><footer>مكتبة الاستعارة — نسخة تجريبية قيد البناء، الدفع والقارئ لم يُفعّلا بعد.<br>
+<a href="how.html">كيف تعمل الاستعارة</a> · <a href="terms.html">الشروط</a> · <a href="privacy.html">الخصوصية</a> · <a href="contact.html">تواصل</a></footer>
+</body></html>

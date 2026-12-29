@@ -1,0 +1,27 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>تفاصيل الكتاب | مكتبة الاستعارة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><a class="logo" href="index.html">مكتبة <span>الاستعارة</span></a>
+<nav><a href="index.html">الرئيسية</a><a href="books.html">الكتب</a><a href="how.html">كيف تعمل الاستعارة</a><a href="terms.html">الشروط</a><a href="privacy.html">الخصوصية</a><a href="contact.html">تواصل</a></nav></header>
+
+<div class="wrap"><div class="detail" id="d"><p>جارٍ التحميل…</p></div></div>
+<script src="assets/app.js"></script><script>
+const id=new URLSearchParams(location.search).get("id");
+loadCatalog().then(bs=>{const b=bs.find(x=>x.id===id);const d=document.getElementById("d");
+if(!b){d.innerHTML="<p>الكتاب غير موجود. <a href='books.html'>عودة للكتالوج</a></p>";return}
+document.title=b.title+" | مكتبة الاستعارة";
+d.innerHTML=`<div>${b.cover?`<img src="${b.cover}" alt="غلاف ${b.title}">`:""}</div><div>
+<span class="cat">${b.category}</span>${b.badge?` <span class="cat">${b.badge}</span>`:""}
+<h2>${b.title}</h2><div class="meta">المؤلف: ${b.author}<br>عدد الصفحات: ${b.pages} صفحة<br>التصنيف: ${b.category}</div>
+<p style="line-height:2">${b.description}</p>
+<h3>مدة الاستعارة</h3><div class="durs">${[7,14,21].map(n=>`<button class="dur${n===7?" sel":""}" data-n="${n}">${n} أيام<b>${fmt(b.prices[n])}</b></button>`).join("")}</div>
+<button class="btn" disabled>استعر الآن — قريبًا</button>
+<p class="note">هذه نسخة تجريبية: الدفع والقارئ داخل الموقع لم يُفعّلا بعد، وسيُعلن عنهما قبل الإطلاق. قيمة الاستعارة تُخصم من سعر الشراء إذا اشتريت الكتاب خلال 30 يومًا من أول استعارة.</p>
+</div>`;
+d.querySelectorAll(".dur").forEach(el=>el.onclick=()=>{d.querySelectorAll(".dur").forEach(x=>x.classList.remove("sel"));el.classList.add("sel")})});
+</script><footer>مكتبة الاستعارة — نسخة تجريبية قيد البناء، الدفع والقارئ لم يُفعّلا بعد.<br>
+<a href="how.html">كيف تعمل الاستعارة</a> · <a href="terms.html">الشروط</a> · <a href="privacy.html">الخصوصية</a> · <a href="contact.html">تواصل</a></footer>
+</body></html>
