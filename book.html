@@ -2,7 +2,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>تفاصيل الكتاب | مكتبة الاستعارة</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css"></head><body>
 <header><a class="logo" href="index.html">مكتبة <span>الاستعارة</span></a>
 <nav><a href="index.html">الرئيسية</a><a href="books.html">الكتب</a><a href="how.html">كيف تعمل الاستعارة</a><a href="terms.html">الشروط</a><a href="privacy.html">الخصوصية</a><a href="contact.html">تواصل</a></nav></header>
@@ -17,11 +17,29 @@ d.innerHTML=`<div>${b.cover?`<img src="${b.cover}" alt="غلاف ${b.title}">`:"
 <span class="cat">${b.category}</span>${b.badge?` <span class="cat">${b.badge}</span>`:""}
 <h2>${b.title}</h2><div class="meta">المؤلف: ${b.author}<br>عدد الصفحات: ${b.pages} صفحة<br>التصنيف: ${b.category}</div>
 <p style="line-height:2">${b.description}</p>
+<div id="pv"></div>
 <h3>مدة الاستعارة</h3><div class="durs">${[7,14,21].map(n=>`<button class="dur${n===7?" sel":""}" data-n="${n}">${n} أيام<b>${fmt(b.prices[n])}</b></button>`).join("")}</div>
 <button class="btn" disabled>استعر الآن — قريبًا</button>
 <p class="note">هذه نسخة تجريبية: الدفع والقارئ داخل الموقع لم يُفعّلا بعد، وسيُعلن عنهما قبل الإطلاق. قيمة الاستعارة تُخصم من سعر الشراء إذا اشتريت الكتاب خلال 30 يومًا من أول استعارة.</p>
 </div>`;
-d.querySelectorAll(".dur").forEach(el=>el.onclick=()=>{d.querySelectorAll(".dur").forEach(x=>x.classList.remove("sel"));el.classList.add("sel")})});
+d.querySelectorAll(".dur").forEach(el=>el.onclick=()=>{d.querySelectorAll(".dur").forEach(x=>x.classList.remove("sel"));el.classList.add("sel")});
+const pv=document.getElementById("pv");
+const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+fetch("data/previews.json").then(r=>r.json()).then(j=>{
+const p=j.previews[b.id];
+if(!p){pv.innerHTML=`<button class="btn pv-btn" disabled>المعاينة قريبًا مع الترجمة</button>`;return}
+pv.innerHTML=`<button class="btn pv-btn" id="pvOpen">اقرأ معاينة مجانية</button>
+<section class="preview" id="pvBox" hidden>
+<div class="pv-head"><b>معاينة مجانية</b><span>${esc(p.title)} — ${esc(p.author)}</span></div>
+${p.blocks.map(x=>x.t==="h"?`<h4>${esc(x.text)}</h4>`:`<p>${esc(x.text)}</p>`).join("")}
+<div class="pv-end"><p>انتهت المعاينة المجانية. أكمل قراءة «${esc(b.title)}» كاملًا بالاستعارة: 7 أيام بـ${fmt(b.prices[7])}، أو 14 يومًا بـ${fmt(b.prices[14])}، أو 21 يومًا بـ${fmt(b.prices[21])} — وقيمة الاستعارة تُخصم من سعر الشراء إذا اشتريت خلال 30 يومًا.</p>
+<button class="btn" disabled>استعر الآن — قريبًا</button></div>
+</section>`;
+const box=document.getElementById("pvBox"),btn=document.getElementById("pvOpen");
+btn.onclick=()=>{const open=box.hidden;box.hidden=!open;btn.textContent=open?"إغلاق المعاينة":"اقرأ معاينة مجانية";if(open)box.scrollIntoView({behavior:"smooth",block:"start"})};
+if(new URLSearchParams(location.search).get("preview")==="1"){box.hidden=false;btn.textContent="إغلاق المعاينة"}
+}).catch(()=>{pv.innerHTML=""});
+});
 </script><footer>مكتبة الاستعارة — نسخة تجريبية قيد البناء، الدفع والقارئ لم يُفعّلا بعد.<br>
 <a href="how.html">كيف تعمل الاستعارة</a> · <a href="terms.html">الشروط</a> · <a href="privacy.html">الخصوصية</a> · <a href="contact.html">تواصل</a></footer>
 </body></html>
